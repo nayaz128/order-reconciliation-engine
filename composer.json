@@ -1,0 +1,29 @@
+{
+  "name": "nayaz/order-reconciliation-engine",
+  "description": "Idempotent order, payment & reconciliation backend service in PHP 8.3",
+  "type": "project",
+  "require": {
+    "php": "^8.3",
+    "slim/slim": "^4.14",
+    "nyholm/psr7": "^1.8",
+    "nyholm/psr7-server": "^1.1",
+    "php-amqplib/php-amqplib": "^3.7",
+    "predis/predis": "^2.2"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^11.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "test": "phpunit"
+  }
+}
